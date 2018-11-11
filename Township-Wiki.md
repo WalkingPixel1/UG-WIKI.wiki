@@ -33,3 +33,23 @@ Some major differences between say factions or towny, is that townships is more 
 * **/township rename <name>** - Renames your town.
 * **/township set <setting> [value]** - Edits town settings.
 * **/township spawn** - Teleports to your town’s spawn location.
+* **/township tax** - Shows info about your town taxes.
+* **/township toggle <setting>** - Toggels town settings.
+* **/township unclaim** - Unclaims region.
+* **/township upgrade** - Upgrades the town to the next level.
+* **/township who <player>** - Checks a player’s current town.
+
+* **/kingdom** - Show info about your current kingdom.
+* **/kingdom cancel** - Cancels a queued kingdom command.
+* **/kingdom confirm** - Confirms a queued kingdom command.
+* **/kingdom cost [level-num]** - Shows the cost of a level.
+* **/kingdom create <name>** - Creates a new kingdom.
+* **/kingdom disband** - Disbands the town.
+* **/kingdom info [town-name]** - Shows info about a kingdom.
+* **/kingdom list** - Lists all existing kingdoms.
+* **/kingdom promte <player> <rank>** - Sets a player’s rank.
+* **/kingdom rename <name>** - Renames your kingdom.
+* **/kingdom set <setting> [value]** - Edits kingdom settings.
+* **/kingdom toggle <setting>** - Toggels kingdom settings.
+* **/kingdom upgrade** - Upgrades the kingdom to the next level.
+* **/tc [message]** - Toggels or sends in town chat
