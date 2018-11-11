@@ -8,23 +8,22 @@ Some major differences between say factions or towny, is that townships is more 
 *  **/township** - Show info about your current town.
 * **/township accept** - Accepts an invitation to a town.
 * **/township addoncost <addon>** - Checks the cost of an add-on.
-* **/township admin help **- Lists admin commands.
+* **/township admin help** - Lists admin commands.
 * **/township bank <view:balance:deposit <withdraw>**
-* **/township buyaddon <addon> **- Purchases an add-on.
+* **/township buyaddon <addon>** - Purchases an add-on.
 * **/township cancel** - Cancels a queued town command.
-* **/township claim **- Claim new regions for your commands.
+* **/township claim** - Claim new regions for your commands.
 * **/township confirm** - Confirms a queued town command.
 
 * **/township cost [level-num]** - Shows the cost of a level.
 * **/township create <name>** - Creates a new town.
-* **/township disband **- Disbands the town.
+* **/township disband** - Disbands the town.
 * **/township help [page]** - Shows the list of Townships commands.
 * **/township info [town-name]** - Shows info about a town.
 * **/township invite <player>** - Invites a player to your town.
 * **/township kick <player>** - Kicks a player from your town.
 * **/township leave** - Leaves your town.
 * **/township list** - Lists all existing towns.
-
 * **/township map** - Shows a map of nearby regions.
 * **/township members** - Lists the members of your town.
 * **/township plot <create:delete:grant:info:revoke> <name> [player]**
